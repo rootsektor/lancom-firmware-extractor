@@ -1,0 +1,13 @@
+# firmware images (copyrighted LANCOM binaries — bring your own)
+*.upx
+
+# extraction outputs
+extracted/
+*/rootfs/
+*.bin
+*.cpio
+*.squashfs
+
+# python
+__pycache__/
+*.pyc
